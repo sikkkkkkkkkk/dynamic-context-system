@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-11-29T01:44:13Z -->
+<!-- Dynamic Context Block | Updated: 2026-11-29T13:09:06Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
-- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
-- [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
-- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
-- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
-- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
-- [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
-- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
-- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
+- [Google Antigravity ACP using "custom-agent" consumes 4x quota per token](https://github.com/google-antigravity/antigravity-cli/issues/1890)
+- [Domes](https://www.shelterpub.com/domes)
+- ['Enormous fear': Scientist shares arrest by ICE despite pristine paper trail](https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail)
+- [Get a Cable Modem Go to Jail (1999)](http://telecom.csail.mit.edu/judy-sammel.html)
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693)
+- [Beating Floating Point at Its Own Game: Posit Arithmetic [pdf]](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf)
+- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu)
+- [Hacker Laws](https://github.com/dwmkerr/hacker-laws)
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/)
+- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/)
 
-*마지막 업데이트: 2026-11-29T01:44:13Z*
+*마지막 업데이트: 2026-11-29T13:09:06Z*
