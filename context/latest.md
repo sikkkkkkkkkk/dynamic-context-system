@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-11-28T12:50:32Z -->
+<!-- Dynamic Context Block | Updated: 2026-11-29T01:44:13Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims](https://malspark.com/blog/malicious-gguf-models-hugging-face/)
-- [Farewell](https://github.com/p-e-w/heretic/issues/601)
-- [Diablo II](https://www.filfre.net/2026/11/diablo-ii/)
-- [Show HN: Fleetlayer – Framework for running many AI agents on multiple machines](https://fleetlayer.ai/)
-- [FastLanes: Next-gen File Format [pdf]](https://research.vu.nl/files/447013431/afroozehphdthesis%20-%2069280d90f0bfd.pdf)
-- [Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html)
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev)
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/)
-- [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/)
-- [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/)
+- [Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter](https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797)
+- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html)
+- [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat)
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872)
+- [Show HN: Venndetta, daily Venn diagram puzzles about real-world data](https://trost.co/venndetta/)
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding)
+- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/)
+- [Werner Vogels' Tech predictions for 2027 and beyond](https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html)
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/)
+- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing)
 
-*마지막 업데이트: 2026-11-28T12:50:32Z*
+*마지막 업데이트: 2026-11-29T01:44:13Z*
