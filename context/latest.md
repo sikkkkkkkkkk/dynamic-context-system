@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-11-30T02:17:31Z -->
+<!-- Dynamic Context Block | Updated: 2026-11-30T15:07:40Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4)
-- [The US Lock of the Web: Let's Talk about Let's Encrypt](https://ache.one/notes/the-us-lock-of-the-web)
-- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate)
-- [Porting Old Llamasoft Games to iOS](https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/)
-- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/)
-- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/)
-- [Increased Capacity Amplifies Direction](https://oak.ninja/blog/2026/11/29/increased-capacity-amplifies-direction.html)
-- [Post-Quantum Encryption Adoption](https://radar.cloudflare.com/post-quantum)
-- [Show HN: A 300k-line Zig desktop environment with its own compositor,GUI toolkit](https://github.com/oxydizer/rediwm)
-- [Are atmospheric CO2 levels lowering our intelligence and making us anxious?](https://www.researchgate.net/publication/328781907_Are_increasing_atmospheric_carbon_dioxide_levels_lowering_our_intelligence_and_making_us_anxious)
+- [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
+- [Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)
+- [Valve's Proton 11.0-3 Brings 15 More Games to Linux](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
+- [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)
+- [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
+- [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
+- [Letter to a Junior Technical Writer](https://passo.uno/letter-to-a-junior-tech-writer/)
+- [AlexNot is a pure-symbolic ARC-AGI-1/2 solver](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
+- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
+- [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
 
-*마지막 업데이트: 2026-11-30T02:17:31Z*
+*마지막 업데이트: 2026-11-30T15:07:40Z*
