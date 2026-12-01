@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-01T09:37:48Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-01T22:25:26Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
-- [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/)
-- [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
-- [Pegasus spyware maker registers as a Canadian lobby](https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html)
-- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)
-- [Cause of FAA systems failure that grounded flights nationwide identified](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html)
-- [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/)
-- [Red heads are linked to a mutation that makes them resistant to anesthesia (2024)](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia)
-- [Why is the keyboard and telephone numbers in a different order? (2020)](https://retrocomputing.stackexchange.com/questions/15611)
-- [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
+- [Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini)
+- [Jovial J73 Compiler](https://github.com/Zaneham/jovial-compiler)
+- [We detail the cost of a story, and how it's gone since we removed the paywall](https://www.sltrib.com/annual-report-2026/)
+- [GTA 6 and the Weaponization of Copyright](https://blog.dera.page/posts/gta-6-weaponization-of-copyright/)
+- [Unnatural Maths](https://www.lrb.co.uk/blog/2026/december/unnatural-maths)
+- [Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
+- [Z2RAM Claims SRAM Memory Speeds at Much Greater Density](https://spectrum.ieee.org/sram-memory-z2ram)
+- [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
+- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
+- [Backblaze sending the names of files on B2 to an ad tracker again](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b)
 
-*마지막 업데이트: 2026-12-01T09:37:48Z*
+*마지막 업데이트: 2026-12-01T22:25:26Z*
