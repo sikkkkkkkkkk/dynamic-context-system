@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-11-30T15:07:40Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-01T09:37:48Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Uncovering Hidden TCP Throttling in the Linux Kernel](https://www.cdn77.com/blog/debugging-nginx-linux-contribution)
-- [Show HN: Symphony – sandboxed coding agents you manage like tickets](https://symphony.stavros.io)
-- [Valve's Proton 11.0-3 Brings 15 More Games to Linux](https://www.linuxjournal.com/content/valves-proton-110-3-brings-15-more-games-linux-better-vr-controller-and-graphics-support)
-- [Ready Soldier One: Video Game Incentives and Law of Armed Conflict Compliance](https://lieber.westpoint.edu/ready-soldier-one-video-game-incentives-law-armed-conflict-compliance/)
-- [Show HN: gh-stats – one self-hostable SVG card for a GitHub profile README](https://gh-stats.com/)
-- [I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)](https://weights-as-code.pages.dev/)
-- [Letter to a Junior Technical Writer](https://passo.uno/letter-to-a-junior-tech-writer/)
-- [AlexNot is a pure-symbolic ARC-AGI-1/2 solver](https://ncase.me/alexnot-paper/AlexNot2026.pdf)
-- [Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs](https://github.com/QuixiAI/nvdriver)
-- [Roc version 0.1.0, eight years in the making](https://rtfeldman.com/roc-0.1.0)
+- [Hetzner Inference API](https://www.hetzner.com/ai/inference-api/)
+- [Bob's Company](https://lucumr.pocoo.org/2026/11/28/bob/)
+- [C++ Needs to Catch Up, and Fast](https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast)
+- [Pegasus spyware maker registers as a Canadian lobby](https://www.thespec.com/news/canada/former-ceo-of-israeli-spyware-company-seeking-ontario-contracts-for-his-new-firm/article_9586fdfa-0475-5008-b02c-4c14fbeec7d2.html)
+- [Cloudflare Clairic System One Extraction Models Are Now Open-Weight](https://blog.cloudflare.com/open-clairic/)
+- [Cause of FAA systems failure that grounded flights nationwide identified](https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html)
+- [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/)
+- [Red heads are linked to a mutation that makes them resistant to anesthesia (2024)](https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia)
+- [Why is the keyboard and telephone numbers in a different order? (2020)](https://retrocomputing.stackexchange.com/questions/15611)
+- [Advent of Puzzles – An advent calendar with 25 logic puzzles](https://adventofpuzzles.io/)
 
-*마지막 업데이트: 2026-11-30T15:07:40Z*
+*마지막 업데이트: 2026-12-01T09:37:48Z*
