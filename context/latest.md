@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-01T22:25:26Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-02T16:28:25Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Caveling-2-Mini (post-trained/fine-tuned Inkling-2-Mini)](https://caveman.so/news/introducing-caveling-2-mini)
-- [Jovial J73 Compiler](https://github.com/Zaneham/jovial-compiler)
-- [We detail the cost of a story, and how it's gone since we removed the paywall](https://www.sltrib.com/annual-report-2026/)
-- [GTA 6 and the Weaponization of Copyright](https://blog.dera.page/posts/gta-6-weaponization-of-copyright/)
-- [Unnatural Maths](https://www.lrb.co.uk/blog/2026/december/unnatural-maths)
-- [Bacteria Linked to Inflammatory Bowel Disease Identified with Help from Gamers](https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers)
-- [Z2RAM Claims SRAM Memory Speeds at Much Greater Density](https://spectrum.ieee.org/sram-memory-z2ram)
-- [ATProto's private data protocol is now in beta](https://atproto.com/blog/the-spaces-public-beta-is-now-live)
-- [Amazon Ergo: A fast, cost-effective open-weights model](https://www.aboutamazon.com/amazon-ergo)
-- [Backblaze sending the names of files on B2 to an ad tracker again](https://bsky.app/profile/simon.overgrown.garden/post/3n2wkmsxzik2b)
+- [AI 'Prepping' for the Medium Term](https://anil.recoil.org/notes/ai-prepping)
+- [NSA Advises Immediate Transition to Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
+- [GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions)
+- [Objections to "AI"](https://eugenrochko.com/robots)
+- [Economist finds locking up students' phones adds 1–2 weeks of learning a year](https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking)
+- [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
+- [Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor](https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244)
+- [The Bitter Lesson Ate Your AI Factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
+- [Show HN: Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking)
+- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/)
 
-*마지막 업데이트: 2026-12-01T22:25:26Z*
+*마지막 업데이트: 2026-12-02T16:28:25Z*
