@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-03T03:36:01Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-03T20:46:04Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)
-- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
-- [Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools)
-- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
-- [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
-- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
-- [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
-- [NPM crossed 1T monthly downloads in September](https://jonchurch.com/npm-global-trend/)
-- [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
-- [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
+- [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm)
+- [Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
+- [NixOS 26.11 Released](https://nixos.org/blog/announcements/2026/nixos-2611/)
+- [Flux 3.1 Image](https://bfl.ai/blog/flux-3-1)
+- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
+- [Rex is now publicly available](https://www.superlogical.com/rex)
+- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
+- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
+- [Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator](https://arktype.io/docs/blog/3.0)
+- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol)
 
-*마지막 업데이트: 2026-12-03T03:36:01Z*
+*마지막 업데이트: 2026-12-03T20:46:04Z*
