@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-02T16:28:25Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-03T03:36:01Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [AI 'Prepping' for the Medium Term](https://anil.recoil.org/notes/ai-prepping)
-- [NSA Advises Immediate Transition to Post-Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/)
-- [GameMaker adopts Godot's AI policy, hoping to establish consistency](https://gamemaker.io/en/blog/gamemaker-ai-contributions)
-- [Objections to "AI"](https://eugenrochko.com/robots)
-- [Economist finds locking up students' phones adds 1–2 weeks of learning a year](https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking)
-- [Don't Trust People Who Talk Like This](https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this)
-- [Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor](https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244)
-- [The Bitter Lesson Ate Your AI Factory](https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/)
-- [Show HN: Code like a Viking (Hávamál programming language)](https://joisig.com/code-like-a-viking)
-- [CellGemma – Model built to help accelerate discovery of new cancer therapies](https://deepmind.google/models/gemma/cellgemma/)
+- [After a year of tinkering, my factory is finally running smoothly](https://twitter.com/Steve_Yegge/status/2127977854944288923)
+- [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html)
+- [Show HN: Open-source guitar practice studio with stem extraction and NAM rigs](https://guitarist.tools)
+- [Anthropic and OpenAI should release their secret internal models](https://www.dwarkesh.com/p/no-internal-external-gap)
+- [OpenSSH Post-Quantum Cryptography](https://www.openssh.org/pq.html)
+- [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/)
+- [Truss: A programming language optimized for agent-written software](https://github.com/finiteloop/truss)
+- [NPM crossed 1T monthly downloads in September](https://jonchurch.com/npm-global-trend/)
+- [Zig gets improved float parser/formatter](https://codeberg.org/ziglang/zig/pulls/37793)
+- [Amber Eye: a Slay the Spire engine approaching top-level play](https://8e9f.github.io/amber_eye/)
 
-*마지막 업데이트: 2026-12-02T16:28:25Z*
+*마지막 업데이트: 2026-12-03T03:36:01Z*
