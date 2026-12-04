@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-04T05:04:36Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-04T10:27:56Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
+- [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
+- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
+- [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/)
+- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
+- [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
+- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
+- [The Profound Benefits of Disrupting Your Circadian Rhythm](https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting)
 - [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
 - [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble)
-- [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)
 - [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
-- [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler)
-- [Certificate Transparency Search: All CT Logs, Free JSON API](https://ctlogs.dev/)
-- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
-- [The post-quantum right answers for December 2026](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/)
-- [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
-- [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031)
 
-*마지막 업데이트: 2026-12-04T05:04:36Z*
+*마지막 업데이트: 2026-12-04T10:27:56Z*
