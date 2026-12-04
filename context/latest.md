@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-03T20:46:04Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-04T05:04:36Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)](https://github.com/veniallc/cell-llm)
-- [Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency](https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901)
-- [NixOS 26.11 Released](https://nixos.org/blog/announcements/2026/nixos-2611/)
-- [Flux 3.1 Image](https://bfl.ai/blog/flux-3-1)
-- [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange)
-- [Rex is now publicly available](https://www.superlogical.com/rex)
-- [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement)
-- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone)
-- [Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator](https://arktype.io/docs/blog/3.0)
-- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol)
+- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
+- [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble)
+- [Qwen4 35B A3B – Artificial Analysis](https://artificialanalysis.ai/models/qwen4-35b-a3b)
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [Am I a developer or just a good Googler? (2013)](https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler)
+- [Certificate Transparency Search: All CT Logs, Free JSON API](https://ctlogs.dev/)
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai)
+- [The post-quantum right answers for December 2026](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/)
+- [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude)
+- [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031)
 
-*마지막 업데이트: 2026-12-03T20:46:04Z*
+*마지막 업데이트: 2026-12-04T05:04:36Z*
