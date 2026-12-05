@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-04T10:27:56Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-05T02:42:19Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [An OS with no threads: The Actor Model](https://www.timdbg.com/posts/dbgos-actor-model/)
-- [How I almost found the eMudhra d=4 Private Key](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html)
-- [Avoiding embarrassment is getting expensive](https://tornikeo.com/avoiding-embarrassment/)
-- [Intellectual Debt After Generative AI](https://www.noemamag.com/intellectual-debt-after-generative-ai/)
-- [Future of Software Is Open Source](https://bexx.io/post/future-of-software-is-open-source/)
-- [Keeping HTTPS Connections Safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/)
-- [The Profound Benefits of Disrupting Your Circadian Rhythm](https://thoughtcurrents.substack.com/p/the-profound-benefits-of-disrupting)
-- [Memtest86 v9.10 adds NUMA support for multi-socket servers](https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10)
-- [OpenAI Is Struggling to Raise Capital: "Air has come out of the bubble"](https://futurism.com/artificial-intelligence/openai-financial-trouble)
-- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
+- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)
+- [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/)
+- [OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)
+- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
+- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
+- [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
+- [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
+- [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
+- [Minimax M4 Benchmarks on Artificial Analysis](https://artificialanalysis.ai/models/minimax-m4)
 
-*마지막 업데이트: 2026-12-04T10:27:56Z*
+*마지막 업데이트: 2026-12-05T02:42:19Z*
