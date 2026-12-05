@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-05T02:42:19Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-05T13:09:07Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf)
-- [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/)
-- [Millennium Prize Problems Update](https://www.claymath.org/news/millennium-prize-problems-update/)
-- [OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false](https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026)
-- [My OpenAI Dot made a discovery without me asking](https://echo.ls/dots-cwc/)
-- [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys)
-- [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645)
-- [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/)
-- [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html)
-- [Minimax M4 Benchmarks on Artificial Analysis](https://artificialanalysis.ai/models/minimax-m4)
+- [Modern ThinkPads suck and I feel like a loser for buying new X1](https://www.reddit.com/r/thinkpad/s/NPoyFragud)
+- [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
+- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
+- [Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?](https://soghoian.net/blog/silence-at-nist-panic-on-x/)
+- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
+- [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html)
+- [FreeHand](https://microsoft.github.io/FreeHand/)
+- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
+- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
 
-*마지막 업데이트: 2026-12-05T02:42:19Z*
+*마지막 업데이트: 2026-12-05T13:09:07Z*
