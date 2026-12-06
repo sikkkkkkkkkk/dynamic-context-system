@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-05T13:09:07Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-06T01:57:24Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Modern ThinkPads suck and I feel like a loser for buying new X1](https://www.reddit.com/r/thinkpad/s/NPoyFragud)
-- [My second-hand 5G router came with a Tailscale backdoor named after me](https://blog.euhe.eu/posts/second-hand-router-backdoor/)
-- [Attention Costs $100k](https://tornikeo.com/your-attention-costs-100k/)
-- [Silence at NIST, Panic on X: Who Gets to Tell Us Our Encryption Is Broken?](https://soghoian.net/blog/silence-at-nist-panic-on-x/)
-- [California to require businesses to provide customers with human support](https://calmatters.digitaldemocracy.org/bills/b-29278)
-- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems)
-- [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html)
-- [FreeHand](https://microsoft.github.io/FreeHand/)
-- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/)
-- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f)
+- [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
+- [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)
+- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
+- [Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)
+- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)
+- ["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
+- [RSS Still Works](https://toolbox.rss.here.now/)
+- [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
+- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
+- [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
 
-*마지막 업데이트: 2026-12-05T13:09:07Z*
+*마지막 업데이트: 2026-12-06T01:57:24Z*
