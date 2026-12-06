@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-06T01:57:24Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-06T13:08:35Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
+- [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
+- [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
+- [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
+- [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
+- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
+- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
+- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
+- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
+- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
 - [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
-- [Why did DoorDash Win (2025)?](https://www.danhock.co/p/why-did-doordash-win)
-- [The bitter lesson for agent memory](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory)
-- [Secret Elliptic Curveballs](https://www.netmeister.org/blog/curveballs.html)
-- [I gave Claude a $100 drone and some instructions](https://oleksgorpynich.com/blog/claude-drone)
-- ["I Know Better Than You": Evaluating Silent Instruction Overrides – 15 Models](https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612)
-- [RSS Still Works](https://toolbox.rss.here.now/)
-- [Royal Society Publishing Photography Competition Finalists 2026](https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/)
-- [OpenBridge, a modern standard for industrial UIs](https://www.openbridge.no)
-- [Brazil Sends Google the Bill for YouTube's Fake AI Doctors](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/)
 
-*마지막 업데이트: 2026-12-06T01:57:24Z*
+*마지막 업데이트: 2026-12-06T13:08:35Z*
