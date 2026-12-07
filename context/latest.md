@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-07T02:08:36Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-07T14:58:05Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)](https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html)
-- [How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)](https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html)
-- [Top 10 AI Tools That Will Transform Your Content Creation in 2025](https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html)
-- [LimeWire AI Studio Review 2023: Details, Pricing & Features](https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html)
-- [Top 10 AI Tools in 2023 That Will Make Your Life Easier](https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html)
-- [Top 10 AI Content Generator & Writer Tools in 2022](https://techncruncher.blogspot.com/2022/11/top-10-ai-content-generator-writer.html)
-- [Beginner Guide to CJ Affiliate (Commission Junction) in 2022](https://techncruncher.blogspot.com/2022/09/cj-affiliate-ultimate-guide-to.html)
-- [TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)](https://techncruncher.blogspot.com/2022/07/top-10-ai-marketing-tools-you-should-use.html)
-- [Most Frequently Asked Questions About Affiliate Marketing](https://techncruncher.blogspot.com/2022/06/most-frequently-asked-questions-about.html)
-- [What is Blockchain: Everything You Need to Know (2022)](https://techncruncher.blogspot.com/2022/04/what-is-blockchain-everything-you-need.html)
+- [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/)
+- [Ask HN: Were you notified by DoorDash about its 274M-account data breach?](https://news.ycombinator.com/item?id=50795410)
+- [The Flattening of Culture Enters the A.I. Era](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)
+- [I Found an RCE on www.google.com](https://simonkoeck.com/writeups/google-formbox-django-template-rce)
+- [Tesla, SpaceX Call Off Merger Talks](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV)
+- [Tesla and SpaceX end talks over blockbuster merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
+- [The smooth 4D Poincaré conjecture is false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)
+- [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
+- [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
+- [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/)
 
-*마지막 업데이트: 2026-12-07T02:08:36Z*
+*마지막 업데이트: 2026-12-07T14:58:05Z*
