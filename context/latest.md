@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-06T13:08:35Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-07T02:08:36Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Delete the Paper, Beat the Authors: Introducing FrontierCS 2 (Benchmark)](https://bair.berkeley.edu/blog/2026/12/03/fcs2/)
-- [Intel confirms Hyper-Threading flaw in several CPUs](https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m)
-- [Minisign 2 Is Here](https://00f.net/2026/12/04/minisign2/)
-- [WordPress Plugin WP Rocket CVE-2026-125812: Exploits in the Wild, Dissected](https://noc.org/articles/wp-rocket-vulnerability-exploit-cve-2026-125812)
-- [OpenSSH adds support for composite ML-DSA 87 / ECDSA p384](https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94)
-- [MAI Transcribe 2.5: The new frontier of speech recognition](https://microsoft.ai/news/mai-transcribe-2-5/)
-- [Plato's Key-a rotation and a global scale let an LLM use other's representations](https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key)
-- [Gaia unveils two-billion-star map of our galaxy and beyond](https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond)
-- [Open Music Theory](https://viva.pressbooks.pub/openmusictheory/)
-- [Linux 7.3 on a stock 4 MB Macintosh Plus](https://github.com/ActionRetro/nugget-linux)
+- [REA: The Open-Source AI Tool That Can Reverse Engineer Almost Anything (2026 Guide)](https://techncruncher.blogspot.com/2026/11/rea-open-source-ai-tool-that-can.html)
+- [How I Get Free Traffic from ChatGPT in 2025 (AIO vs SEO)](https://techncruncher.blogspot.com/2025/12/how-i-get-free-traffic-from-chatgpt-in.html)
+- [Top 10 AI Tools That Will Transform Your Content Creation in 2025](https://techncruncher.blogspot.com/2025/01/top-10-ai-tools-that-will-transform.html)
+- [LimeWire AI Studio Review 2023: Details, Pricing & Features](https://techncruncher.blogspot.com/2023/12/limewire-ai-studio-review-2023-details.html)
+- [Top 10 AI Tools in 2023 That Will Make Your Life Easier](https://techncruncher.blogspot.com/2023/01/top-10-ai-tools-in-2023-that-will-make.html)
+- [Top 10 AI Content Generator & Writer Tools in 2022](https://techncruncher.blogspot.com/2022/11/top-10-ai-content-generator-writer.html)
+- [Beginner Guide to CJ Affiliate (Commission Junction) in 2022](https://techncruncher.blogspot.com/2022/09/cj-affiliate-ultimate-guide-to.html)
+- [TOP 11 AI MARKETING TOOLS YOU SHOULD USE (Updated 2022)](https://techncruncher.blogspot.com/2022/07/top-10-ai-marketing-tools-you-should-use.html)
+- [Most Frequently Asked Questions About Affiliate Marketing](https://techncruncher.blogspot.com/2022/06/most-frequently-asked-questions-about.html)
+- [What is Blockchain: Everything You Need to Know (2022)](https://techncruncher.blogspot.com/2022/04/what-is-blockchain-everything-you-need.html)
 
-*마지막 업데이트: 2026-12-06T13:08:35Z*
+*마지막 업데이트: 2026-12-07T02:08:36Z*
