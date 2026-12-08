@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-08T06:55:32Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-08T15:20:39Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
+- [To Catch an Uplift: Measuring the Impact of Ads on Netflix](https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d)
+- [HashiCorp Has Been Breached](https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844)
+- [Nvidia legal chief distances himself from customer vetting over smuggling](https://www.ft.com/content/6be18d8a-aa05-40f9-9189-b0620d50e2af)
+- [Show HN: Gaussian Splat of a Blue Morpho Didius](https://superspl.at/scene/5a0f9818)
+- ['War Thunder' Forum, Famous for Leaking Government Secrets, Is Shutting Down](https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en)
+- [QuestDB (YC S20) Is Hiring a Core Database Engineer](https://questdb.com/careers/core-database-engineer/)
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617)
+- [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/)
+- [Asked coding agents to record the problems while working, they recorded nothing](https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/)
 - [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
-- [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)
-- [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
-- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
-- [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis)
-- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
-- [The life and times of "Colorless green ideas sleep furiously"](https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/)
-- [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin)
-- [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn)
-- [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
 
-*마지막 업데이트: 2026-12-08T06:55:32Z*
+*마지막 업데이트: 2026-12-08T15:20:39Z*
