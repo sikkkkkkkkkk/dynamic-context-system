@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-07T14:58:05Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-08T06:55:32Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Materia-UI: A Final Fantasy VII UI component library](https://www.materia-ui.com/)
-- [Ask HN: Were you notified by DoorDash about its 274M-account data breach?](https://news.ycombinator.com/item?id=50795410)
-- [The Flattening of Culture Enters the A.I. Era](https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era)
-- [I Found an RCE on www.google.com](https://simonkoeck.com/writeups/google-formbox-django-template-rce)
-- [Tesla, SpaceX Call Off Merger Talks](https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV)
-- [Tesla and SpaceX end talks over blockbuster merger](https://www.ft.com/content/28e30186-b30d-43b6-bb07-c03611ba39b2)
-- [The smooth 4D Poincaré conjecture is false](https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/)
-- [RCE Exploit in TeamViewer](https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/)
-- [No Internet, No Problem: LoRa for an Off-Grid Alpine Hut](https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/)
-- [Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)](https://wasmdroid.dev/)
+- [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/)
+- [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/)
+- [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/)
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/)
+- [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis)
+- [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy)
+- [The life and times of "Colorless green ideas sleep furiously"](https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/)
+- [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin)
+- [Show HN: Frostbyte – A lightweight Linear alternative for you and Claude Code](https://getfrostbyte.dev/?via=hn)
+- [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/)
 
-*마지막 업데이트: 2026-12-07T14:58:05Z*
+*마지막 업데이트: 2026-12-08T06:55:32Z*
