@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-09T05:11:12Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-09T17:46:11Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Apple launches iPhone which can be restricted remotely for missed payments](https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/)
-- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal)
-- [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price)
-- [Amazon, Microsoft and Google now hold more IPv4 addresses than the US military](https://ipinfo.io/blog/state-of-the-internet-2026)
-- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa)
-- [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/)
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html)
-- [Vega](https://www.nianticspatial.com/blog/vega)
-- [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907)
-- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/)
+- [Fourteen US sailors took their lives during Iran war, Navy confirms](https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides)
+- [Years Long Infiltration of a Clearnet Pedophile Advocacy Network](https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long)
+- [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
+- [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
+- [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
+- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
+- [SwiftCrossUI](https://swiftcrossui.dev)
+- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
+- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
+- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
 
-*마지막 업데이트: 2026-12-09T05:11:12Z*
+*마지막 업데이트: 2026-12-09T17:46:11Z*
