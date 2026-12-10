@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-09T17:46:11Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-10T09:05:17Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Fourteen US sailors took their lives during Iran war, Navy confirms](https://www.theguardian.com/us-news/2026/dec/08/iran-war-navy-suicides)
-- [Years Long Infiltration of a Clearnet Pedophile Advocacy Network](https://gpatricksec.substack.com/p/hidden-in-plain-site-a-years-long)
-- [Anthropic tries to block Claude from being used to crack security systems](https://www.bbc.com/news/articles/cmg46px4gee7o)
-- [Hetzner threatened to lock out BetterStack](https://betterstack.com/blog/hetzner-locks-our-servers/)
-- [Theta. The first foundation model of neural networks](https://weightspacelabs.ai/theta/)
-- [Why are we taking AI executives seriously?](https://news.ycombinator.com/item?id=50822944)
-- [SwiftCrossUI](https://swiftcrossui.dev)
-- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html)
-- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/)
-- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/)
+- [macOS Golden Gate appears to send analytics despite Share Mac Analytics disabled](https://lapcatsoftware.com/articles/2026/12/3.html)
+- [Simplefold2: Efficient Biomolecular Co-Folding with Transformers](https://github.com/apple-aiml-research/ml-simplefold)
+- [Show HN: Ultra-wideband pt. 1 – how it works](https://awill.co/uwb-pt1)
+- [Run iOS 27 as an App on Android](https://github.com/tiann/iDroid)
+- [A bill to provide for federal oversight of frontier AI [pdf]](https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf)
+- [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain)
+- [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290)
+- [Oil Wells Hidden in Plain Sight in L.A](https://lamag.com/technology/hidden-oil-wells/)
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW)
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/)
 
-*마지막 업데이트: 2026-12-09T17:46:11Z*
+*마지막 업데이트: 2026-12-10T09:05:17Z*
