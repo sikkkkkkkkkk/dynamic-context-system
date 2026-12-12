@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-11T20:39:41Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-12T10:48:48Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/)
-- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/)
-- [What insurance claims say about Waymo safety](https://www.swissre.com/reinsurance/insights/waymo-safety.html)
-- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/)
-- [Dark Mode for HN (Request)](https://news.ycombinator.com/item?id=50856923)
-- [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/)
-- [Crush v1.0.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0)
-- [Lean is cool, but have you heard of Dafny?](https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny)
-- [Secret Squares: Why Do Quadratic Forms Rule Physics?](https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/)
-- [Revealed: UK Police Are Using Phone-Extraction Technology Against Activists](https://zeteo.uk/p/revealed-how-uk-police-use-phone)
+- [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
+- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
+- [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
+- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
+- [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
+- [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
+- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
+- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
+- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
 
-*마지막 업데이트: 2026-12-11T20:39:41Z*
+*마지막 업데이트: 2026-12-12T10:48:48Z*
