@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-12T10:48:48Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-12T19:26:40Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Humans Have Rights. Machines Do Not](https://spectrum.ieee.org/human-vs-machine-rights)
-- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/)
-- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/)
-- [Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)](https://rdui.app)
-- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/)
-- [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world)
-- [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/)
-- [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0)
-- [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator)
-- [Portable Markdown – A PDF Alternative](https://portablemarkdown.com)
+- [Introducing Powercore | Tesla Megapack](https://www.youtube.com/watch?v=ttP8a-bwyMs)
+- [Anthropic employees using newfound wealth to build sprawling doomsday compounds](https://www.the-express.com/news/us-news/221359/anthropic-employees-wealth-doomsday-compounds)
+- [OpenAI proves the abc conjecture [pdf]](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf)
+- [QEMU is wasting your time](https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time)
+- [MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more](https://www.openwall.com/lists/oss-security/2026/12/12/5)
+- [TableTop-Beamer: Atmospheric projection mapping for tabletop board games](https://github.com/McFredward/TableTop-Beamer)
+- [Southern Ocean nears ominous shell-dissolving threshold](https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold)
+- [Where We Live, and Where We Don't](https://wherewelive.bogachev.fr/)
+- [Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon](https://github.com/dadanobel/ptolemy)
+- [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron)
 
-*마지막 업데이트: 2026-12-12T10:48:48Z*
+*마지막 업데이트: 2026-12-12T19:26:40Z*
