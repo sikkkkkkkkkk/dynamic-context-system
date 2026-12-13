@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-13T08:55:26Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-13T18:57:00Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk)
-- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/)
-- [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/)
-- [SciFi Book Awards Browser](https://claude.ai/artifact/LFheRdvYsk5K48BocLPCSb#grid)
-- [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md)
-- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798)
-- [An Agreement with André, and What's Next](https://rubycentral.org/news/an-agreement-and-whats-next/)
-- [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/)
-- [Unblockable Communication with Gravity [pdf]](https://arxiv.org/abs/2511.16710)
-- [Where does P-256 live in a passport?](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/)
+- [Ask HN: AI Engineers, how do you deal with overwhelm?](https://news.ycombinator.com/item?id=50879332)
+- ['The era of NDAs is over': Tech companies retrench under pressure](https://www.politico.com/news/2026/12/12/ndas-tech-companies-no-more-01204006)
+- [Rust Needs to Decentralize](https://jyn.dev/rust-needs-to-decentralize/)
+- [First Steps on a New Server](https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/)
+- [Deterministic BitTorrent Infohashes for Open-Weight Models](https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md)
+- [A list of 300+ Android phones running iOS 16.7 to iOS 27](https://hackios.appaiproxy.com/)
+- [I turned my hometown into a 144 km² open world by talking to an old Echo Dot](https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/)
+- [Ask HN: Best Podcasts of 2026?](https://news.ycombinator.com/item?id=50876124)
+- [Apple's password reset is offline with error 503](https://iforgot.apple.com/)
+- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat)
 
-*마지막 업데이트: 2026-12-13T08:55:26Z*
+*마지막 업데이트: 2026-12-13T18:57:00Z*
