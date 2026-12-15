@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-14T20:37:29Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-15T15:09:11Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Ant Colony Simulation](https://antcolonysimulation.com/)
+- [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
+- [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
+- [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
+- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
+- [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
+- [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
+- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
 - [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
-- [Skydive](https://openai.com/index/meet-skydive/)
-- [Simulating iOS and Android](https://peachsim.com/why)
-- [Extra Posted Pay for Managing People vs. IC Roles by Experience: +11%, +8%, +42%](https://jobs.mobiusengine.ai/research/manager-jobs)
-- [Permission received from Arm to keep running this site](https://arm.jonpalmisc.com/?date=20261214)
-- [No home](https://ethanmarcotte.com/wrote/no-home/)
-- [I cut GTA Online loading times by 70% (2021)](https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/)
-- [US cybersecurity firm Kryptos Logic provided code which powered Predator spyware](https://www.lighthousereports.com/investigation/hidden-exploits/)
-- [Show HN: Grad – open-source post-training stack for developers](https://github.com/gradiated/grad)
 
-*마지막 업데이트: 2026-12-14T20:37:29Z*
+*마지막 업데이트: 2026-12-15T15:09:11Z*
