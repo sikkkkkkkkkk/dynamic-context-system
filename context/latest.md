@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-15T15:09:11Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-16T00:08:51Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Principles of Loop Engineering](https://jonathannen.com/principles-of-loop-engineering/)
-- [The Xserve Raid Battery Module Has an iBook G3 Battery Inside](https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery/)
-- [Kill Your Darlings: Your Network Edge Needs to Go](https://taggart-tech.com/edge/)
-- [Haiku Activity and Contract Report, November 2026](https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026)
-- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
-- [Verification of the Alpöge–Anonymous–Claude Lean Proofs](https://math.mit.edu/~drew/alpoge-anon-claude/index.html)
-- [Unauthorized access to the information system of France's Ministry of Finance](https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/)
-- [MacBooks can feel what you type: read keystrokes from the built-in motion sensor](https://github.com/ds-kimi/keytremor)
-- [Technical Review at Oxide](https://rfd.shared.oxide.computer/rfd/0801)
-- [I got hacked and now treat local security with more care](https://mrlokans.work/posts/towards-a-more-secure-local-environment/)
+- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/)
+- [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/)
+- [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683)
+- [CVS's Mandatory Prescription App Trains AI/sells ads based on your health info](https://www.health100.com/phr_privacy_policy)
+- [Cornell-born detector that sees atoms now on the market](https://news.cornell.edu/stories/2026/11/cornell-born-detector-sees-atoms-now-market)
+- [Pwned Rewind](https://rewind.haveibeenpwned.com/)
+- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/)
+- [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326)
+- [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc)
+- [Windows testing 2 new sub system NtBasic and TrustedApp](https://blog.himanshuanand.com/2026/12/windows-basic-process-trustedapp/)
 
-*마지막 업데이트: 2026-12-15T15:09:11Z*
+*마지막 업데이트: 2026-12-16T00:08:51Z*
