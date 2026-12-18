@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-17T23:59:10Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-18T10:26:19Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed)
-- [Pangram Bounty Claimed](https://www.pangram.com/blog/false-positive-bounty-update-2026)
-- [Show HN: Dotplane, SQL editor with built-in data analysis](https://dotplane.ai/app)
-- [Show HN: My DeepSeek Harness Plugins: Kanban, Handoff, Sidecar, YAML Workflows](https://lukstei.com/dsh-plugins/)
-- [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519)
-- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227)
-- [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/)
-- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/)
-- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/)
-- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak)
+- [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
+- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
+- [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/)
+- [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
+- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
+- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
+- [The Hacker News community in your city](https://meet.hn)
+- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
+- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
+- [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
 
-*마지막 업데이트: 2026-12-17T23:59:10Z*
+*마지막 업데이트: 2026-12-18T10:26:19Z*
