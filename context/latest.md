@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-18T10:26:19Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-18T23:58:22Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Show HN: Fredrin.com – The Multiplayer Software Factory](https://www.fredrin.com)
-- [Lies, Damned Lies, and AI Benchmarks](https://hamel.dev/blog/posts/benchmarks/)
-- [I almost got banned from Hacker News (2022)](https://www.jeffgeerling.com/blog/2022/i-almost-got-banned-hacker-news/)
-- [What Should Students of Machine Learning Still Learn?](https://arxiv.org/abs/2612.28743)
-- [NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card](https://github.com/jonathanmuller/NoModem)
-- [Open-source ~30 MB Go alternative to OpenAI Skydive](https://github.com/web-casa/divemakeup)
-- [The Hacker News community in your city](https://meet.hn)
-- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic)
-- [My first hardware project in Shenzhen](https://livingmechanisms.com/blog/piaf-in-shenzhen/)
-- [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424)
+- [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
+- [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
+- [Immich v4.0](https://immich.app/blog/v4.0.0-release)
+- [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
+- [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
+- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
+- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
+- [PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver](https://subjective.work/blog/piskuit/en.html)
+- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
+- [Bongo Cat](https://bongo.cat/)
 
-*마지막 업데이트: 2026-12-18T10:26:19Z*
+*마지막 업데이트: 2026-12-18T23:58:22Z*
