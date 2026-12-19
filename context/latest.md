@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-18T23:58:22Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-19T09:56:34Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
+- [Show HN: ML News – Hacker News for machine learning related content](https://mlnews.fyi/)
+- [Discord: Enabling Project Phoenix](http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/)
+- [“Reject all” didn’t stop tracking on popular websites where the click worked](https://opendingo.com/research/2026-11-popular-websites)
+- [Gitlab.com now supports post-quantum SSH keys](https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/)
+- [Ask HN: How can one help improve open models?](https://news.ycombinator.com/item?id=50960937)
+- [Expanding our safeguards on AI research](https://www.anthropic.com/news/expanding-safeguards-ai-research)
+- [Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook](https://weirdware.io/aurora/cyberpunk-performance.html)
 - [Three bugs in Anthropic's verified Rattle parser](https://modulovalue.com/blog/bugs-in-a-verified-parser/)
-- [LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels](https://arxiv.org/abs/2612.14168)
-- [Immich v4.0](https://immich.app/blog/v4.0.0-release)
+- [Next-token prediction in 0.76 milliseconds on a single CPU core](https://arxiv.org/abs/2612.28930)
 - [GTA VI Now Playable at 30 FPS on Linux](https://portwatch-vi.xyz/)
-- [Luigi Mangione sentenced to 35 years in prison for killing health insurance CEO](https://www.reuters.com/legal/government/mangione-due-sentencing-health-insurance-ceo-killing-case-2026-12-18/)
-- [Muse Glimmer 1.5](https://dev.meta.ai/models/muse-glimmer)
-- [Redis confirms GitHub breach: Hijacked accounts hit signing key](https://knoxcall.com/blog/article/redis-github-breach-package-signing-key)
-- [PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver](https://subjective.work/blog/piskuit/en.html)
-- [New versions of CockroachDB are going to be closed source](https://www.cockroachlabs.com/blog/source-code-protection/)
-- [Bongo Cat](https://bongo.cat/)
 
-*마지막 업데이트: 2026-12-18T23:58:22Z*
+*마지막 업데이트: 2026-12-19T09:56:34Z*
