@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-20T09:59:38Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-20T23:59:52Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [TypeScript's new Content Mapper API is a big deal](https://colinhacks.com/essays/typescript-content-mappers)
-- [AMD's Venice SoC: Navigating the Data Canals](https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data)
-- [Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s](https://compute.cheap/models/deepseek-v4-1-flash)
-- [Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip](https://github.com/gianklug/esp-dect)
-- [Claudnt: A chatbot that refuses every request](https://www.daniellitt.com/research-preview/)
-- [The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q](https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture)
-- [Don't pay Claude API rates](https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html)
-- [Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html)
-- [Tell HN: LinkedIn is resorting to fraud to sell premium](https://news.ycombinator.com/item?id=50968901)
-- [Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code](https://news.ycombinator.com/item?id=50968353)
+- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
+- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
+- [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
+- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
+- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
+- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
+- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
+- [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/)
+- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
+- [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
 
-*마지막 업데이트: 2026-12-20T09:59:38Z*
+*마지막 업데이트: 2026-12-20T23:59:52Z*
