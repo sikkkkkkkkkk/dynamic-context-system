@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-20T23:59:52Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-21T11:39:42Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Hacks went exponential in 2026 – CVEs hit a 32x pace](https://www.petervijeh.com/projects/hacks-and-outages)
-- [Unexpected goal drift during use of an internal model](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/)
-- [An Unneccessary Number of Alphas](https://thejpster.org.uk/blog/blog-2026-12-16/)
-- [Iskierka – programming language for synthetic data generation](https://github.com/wojfil/iskierka)
-- [I got a live feed of everyone's Gemini chat titles](https://paul.koeck.dev/writeups/gemini-chat-titles)
-- [3FS: High Performance Distributed Filesystem](https://github.com/deepseek-ai/3fs)
-- [A 17 year old macOS bug](https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug)
-- [What models do when humanity disappears](https://octopus-os.si/experiments/silent-earth/)
-- [Luxir: Open-source, Full-text, vector and faceted search with analytics engine](https://luxir.org/)
-- [Lode Runner 2099 (now with online vs/coop play)](https://loderunner2099.techpique.com)
+- [Working on Servo and improving the web platform for everyone](https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/)
+- [Epic Games Prohibits AI Models to Train on Their Content](https://legal.epicgames.com/epicgames/tos/preview)
+- [To Anthropic: "Not a great way for paying back what you learned from others"](https://twitter.com/arthurmensch/status/2134902728568774739)
+- [We Investigated Modern Slavery for 4 Years. It's Worse [video]](https://www.youtube.com/watch?v=A2WoI4e50XU)
+- [Multiple Bangladeshi banks suspend digital services to address cyberattack risks](https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661)
+- [MIT IAP 2027](https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/)
+- [Yubikey-Agent, Now with Post-Quantum SSH Keys](https://words.filippo.io/yubikey-agent-pqc/)
+- [EY study finds AI value is lost where work hasn’t been redesigned](https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned)
+- [Japan's smartphone act at one year: app fees fall, 4% switched browser or search](https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens)
+- [Goodbye, Anthropic](https://verne.sh/goodbye-anthropic/)
 
-*마지막 업데이트: 2026-12-20T23:59:52Z*
+*마지막 업데이트: 2026-12-21T11:39:42Z*
