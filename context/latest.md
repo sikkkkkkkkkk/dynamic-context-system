@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-22T02:27:33Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-22T11:16:03Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS](https://mesmer.tools/free-tools/tts-generator)
-- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/)
-- [Opus 5.6 blocks any research in number theory and algebraic geometry](https://twitter.com/littmath/status/2135122318204526837)
-- [Apple Container](https://github.com/apple/container)
-- [Opus 5.6 can't write a tokenizer](https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1)
-- [IACR Board Statement on AI and the Future of Open Cryptographic Research](https://iacr.org/policy/ai_statement.html)
-- [The unreasonable effectiveness of affine transformations](https://liorpachter.wordpress.com/2026/12/21/affine-transformations/)
-- [Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known](https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months)
-- [Starship Flight 16](https://www.spacex.com/launches/starship-flight-16)
-- [macOS Golden Gate 27.3.1 Released](https://support.apple.com/en-us/150285)
+- [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
+- [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
+- [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
+- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
+- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
+- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
+- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
+- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
+- [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
+- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
 
-*마지막 업데이트: 2026-12-22T02:27:33Z*
+*마지막 업데이트: 2026-12-22T11:16:03Z*
