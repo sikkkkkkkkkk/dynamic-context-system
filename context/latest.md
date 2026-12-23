@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-22T11:16:03Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-23T00:51:10Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [A Little Gift: Inboxctl](https://xlii.space/eng/little-gift-inboxctl/)
-- [Unofficial My Dacia (Renault) API – auth flow, 96 endpoint templates, CLI](https://github.com/AdamBoulton/dacia-api)
-- [Astra Refuses to Write Code](https://news.ycombinator.com/item?id=51004152)
-- [Ask HN: Any way we could have an additional, non-AI frontpage?](https://news.ycombinator.com/item?id=51004044)
-- [ASML Statement on Match Act](https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act)
-- [I'm canceling my Anthropic Max subscription](https://news.ycombinator.com/item?id=51002983)
-- [Ask HN: Where did you move to from Claude Code](https://news.ycombinator.com/item?id=51002896)
-- [Claude won't finish an XSS audit on my own website without “Defense Access”](https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27)
-- [A simple shot shows promise to reverse osteoarthritis within weeks](https://www.colorado.edu/today/2026/04/06/simple-shot-shows-promise-reverse-osteoarthritis-within-weeks)
-- [Radiance Sweeping – Building Real-Time Global Illumination](https://jason.today/radiance-sweeping-post)
+- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
+- [Letting Go of an Identity](https://jaronpate.com/writing/2026/letting-go)
+- [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
+- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
+- [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
+- [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
+- [Web images leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information)
+- [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
+- [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
+- [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
 
-*마지막 업데이트: 2026-12-22T11:16:03Z*
+*마지막 업데이트: 2026-12-23T00:51:10Z*
