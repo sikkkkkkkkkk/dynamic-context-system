@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-23T00:51:10Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-23T11:19:37Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Cloudflare's Responsible AI page stops saying they don't train LLMs on your data](https://news.ycombinator.com/item?id=51016411)
-- [Letting Go of an Identity](https://jaronpate.com/writing/2026/letting-go)
-- [What made Bell Labs special? (2012) [pdf]](https://sites.stat.columbia.edu/gelman/research/published/bell.pdf)
-- [A woman who mapped the moon](https://www.themarginalian.org/2026/12/20/annabel-olson-usgs/)
-- [I love you, William Morris](https://www.deadlanguagesociety.com/p/i-love-you-william-morris)
-- [Insectothopter, a tiny robot from the 70s by the CIA](https://www.cia.gov/legacy/museum/artifact/insectothopter/)
-- [Web images leak private information](https://johnaugust.com/2026/web-images-quietly-leak-private-information)
-- [VioletOS: Smartphone operating system built on the seL4 microkernel](https://tellviolet.com/)
-- [An update on OpenAI's approach to safety cases](https://openai.com/index/openai-safety-cases-update/)
-- [Forgejo source repository compromised by disgruntled contributor](https://social.anoxinon.de/@Codeberg/117831508891479730)
+- [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
+- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
+- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
+- [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
+- [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
+- [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
+- [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
+- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
+- [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
+- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
 
-*마지막 업데이트: 2026-12-23T00:51:10Z*
+*마지막 업데이트: 2026-12-23T11:19:37Z*
