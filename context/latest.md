@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-24T00:58:43Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-24T11:18:27Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
+- [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
+- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
+- [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
+- [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
+- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
+- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
+- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
+- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
+- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
 - [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
-- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
-- [I Stand with ASML](https://lithowar.com/stand-with-asml/)
-- [Ono-Sendai Model 7](https://runbeyondreality.com/)
-- [The Tragedy of WebRTC](https://pion.ly/blog/the-tragedy-of-webrtc/)
-- [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
-- [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
-- [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
-- [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
-- [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704)
 
-*마지막 업데이트: 2026-12-24T00:58:43Z*
+*마지막 업데이트: 2026-12-24T11:18:27Z*
