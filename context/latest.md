@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-23T11:19:37Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-24T00:58:43Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [The PhD System in Mathematics](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/)
-- [Ask HN: Will "AI Safety and Guardrails" ultimately lead us to a dystopia?](https://news.ycombinator.com/item?id=51020354)
-- [Tell HN: Claude Is Stopping My Everything](https://news.ycombinator.com/item?id=51019938)
-- [Microsoft's 1.4B Buildings](https://tech.marksblogg.com/ms-buildings-2026-11.html)
-- [Show HN: Elda – Erlang with a simpler syntax and a live-reloading shell](https://github.com/otthe/elda)
-- [Baldur's Gate II](https://www.filfre.net/2026/12/baldurs-gate-ii/)
-- [Using GitHub from IPv6-only hosts](https://bitblueten.de/posts/2026-01-24-github-ipv6/)
-- [Independent Assessment of Anthropic’s Agent Control and Monitoring Systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/)
-- [Targeted model compression leads to compute multipliers](https://www.doubleai.com/research/compression-and-mechanistic-intervention)
-- [Moonshot Kimi 3.2 Flash](https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart)
+- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+- [Neon vs. Opus: we measured what benchmarks can't tell you](https://devin.ai/blog/neon-vs-opus)
+- [I Stand with ASML](https://lithowar.com/stand-with-asml/)
+- [Ono-Sendai Model 7](https://runbeyondreality.com/)
+- [The Tragedy of WebRTC](https://pion.ly/blog/the-tragedy-of-webrtc/)
+- [Ironies of Automation [pdf]](https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf)
+- [DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth](https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e)
+- [Exercise does not cause Atrial Fibrillation in men](https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men/)
+- [Paged Out Issue #10 [pdf]](https://pagedout.institute/download/PagedOut_010.pdf)
+- [Ask HN: Books where one page holds what took you years to learn?](https://news.ycombinator.com/item?id=51028704)
 
-*마지막 업데이트: 2026-12-23T11:19:37Z*
+*마지막 업데이트: 2026-12-24T00:58:43Z*
