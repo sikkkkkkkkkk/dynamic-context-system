@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-25T00:56:21Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-25T11:25:43Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine)
-- [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+- [CollectWise (YC F24) Is Hiring](https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure)
+- [Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux](https://regolith-desktop.com/)
+- [Evenlab, a new color space](https://meetevenlab.vercel.app/)
+- [Opus had silently removed full protein sequences from our mutation SFT data](https://twitter.com/wufang40615703/status/2136311263143874671)
+- [Windows 3.1 source code from OS/2 leaked](https://archive.org/details/ibm-os2-v2.x-windows-3.1-source-code)
+- [Anacron was backdoored, what now](https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/)
+- [What's New in Ruby 4.1](https://nithinbekal.com/posts/ruby-4-1/)
+- [Zerotier Data Security Incident](https://status.zerotier.com/posts/details/PEAUZTB)
+- [Meta's legal exposure for spammy ads isn't going away quickly](https://blog.ericgoldman.org/archives/2026/12/metas-legal-exposure-for-spammy-ads-isnt-going-away-quickly.htm)
 - [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
-- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
-- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
-- [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
-- [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
-- [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html)
-- [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
-- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 
-*마지막 업데이트: 2026-12-25T00:56:21Z*
+*마지막 업데이트: 2026-12-25T11:25:43Z*
