@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-24T11:18:27Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-25T00:56:21Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [New technology can diagnose four deadly diseases in an hour with little blood](https://conductorshare.nd.edu/news/new-technology-can-diagnose-four-deadly-diseases-in-an-hour/)
-- [Samsung moves SmartThings API access behind paywall](https://community.smartthings.com/t/changes-to-the-smartthings-integration-for-home-assistant-what-s-happening-and-what-you-need-to-do/311942)
-- [Derek Lowe: A Clinical Trial Nightmare](https://www.science.org/content/blog-post/clinical-trial-nightmare)
-- [OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)](https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c)
-- [Neutrino-2: Frontier 26B Reasoning in 4.8 GB](https://www.fermionresearch.com/research/neutrino-2/)
-- [Did OpenAI just ban Codex from composing music through code?](https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/)
-- [A sonnet for another machine](https://openai.com/index/surprising-agent-behavior-in-eim1/)
-- [Warn HN: Vultr server down for 3 days, support unreachable](https://news.ycombinator.com/item?id=51031812)
-- [Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes](https://nissestyrelsen.dk/en/index.html)
-- [Opus 5.6 passes Opus 5.5 as most condescending model](https://micjm.com/blog/opus-5.6-most-condescending/)
+- [Ombrine – a web browser written from scratch in Go](https://github.com/ombrine/ombrine)
+- [Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation](https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/)
+- [A full 0-click AirDrop chain from a TLS bug](https://calif.io/research/airdrop)
+- [Roc is sans-io](https://arjunbajaj.com/roc-is-sans-io/)
+- [Backdoor in upstream anacron since Dec 2025](https://www.openwall.com/lists/oss-security/2026/12/24/12)
+- [An Ode to Header Files](https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html)
+- [NitroUI builds native iOS and Android apps with React and TypeScript](https://github.com/margelo/nitro-ui)
+- [The App Store and the end of software scarcity](https://www.manton.org/2026/12/24/the-app-store-and-the.html)
+- [The CIA Station in Mexico: The Last JFK Assassination Records Secrets](https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records)
+- [Tell HN: Merry Christmas](https://news.ycombinator.com/item?id=51039205)
 
-*마지막 업데이트: 2026-12-24T11:18:27Z*
+*마지막 업데이트: 2026-12-25T00:56:21Z*
