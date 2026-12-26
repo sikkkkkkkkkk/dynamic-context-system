@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-26T00:43:24Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-26T10:53:14Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
+- [SonicBoom-v0.2.0, Vulkan and compacted SBoM](https://hardenedvault.com/articles/sonicboom-v0-2-0)
+- [Happy Eyeballs v3 in Firefox](https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00)
+- [Bookworm is a 3D PDF reader](https://github.com/resarytrew/bookworm)
+- [Abandonment of safe medical advice by LLMs under patient resistance](https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F)
+- [In-browser STM32 bare metal Arduino-like IDE](https://www.eevblog.com/forum/microcontrollers/in-browser-stm32-bare-metal-ide/)
+- [Thin NbP wires outperform copper in computer chips](https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/)
+- [Evil Attractor States in LLMs](https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms)
 - [150 Years of the Telephone](https://spectrum.ieee.org/ieee-150-years-telephone)
 - [End of an Era](https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era)
-- [Show HN: Zr – Ruby compiler written in Ruby](https://github.com/ryanseys/zr)
-- [Recreation of the EIM-1 wedding alignment incident](https://heartofthelake.art/)
 - [Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows](https://github.com/daedlock/hyperbox)
-- [I Built a Ruby Compiler](https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/)
-- [Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails](https://twitter.com/_sholtodouglas/status/2136543791209455758)
-- [Ask HN: What fiction books have you been reading in 2026?](https://news.ycombinator.com/item?id=51053147)
-- [Hy4.1 Flash](https://github.com/Tencent-Hunyuan/Hy4.1-flash)
-- [Jev 1.16](https://typesafe.ai/blog/jev-1-16)
 
-*마지막 업데이트: 2026-12-26T00:43:24Z*
+*마지막 업데이트: 2026-12-26T10:53:14Z*
