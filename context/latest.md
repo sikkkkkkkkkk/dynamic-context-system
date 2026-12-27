@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-27T00:12:16Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-27T11:01:22Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [The Art of the Holzhausen](https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html)
-- [Can AI Do Your Taxes? Not Quite Yet](https://blog.colelabs.dev/posts/irs-solving-part1/)
-- [Ask HN: Is your 3D printer worth the time and money for you?](https://news.ycombinator.com/item?id=51067585)
-- [State of Obsidian 2026](https://obsidian.md/2026/)
-- [Reflections on Gandhi (1949)](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi/)
-- [Is buffer overflow detection already clean in Qwen3-32B?](https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b)
-- [Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes](https://github.com/RavenscarAI/WholeChip)
-- [UK Pirate Radio – Archive of British pirate radio stations](https://ukpirateradio.co.uk/)
-- [C/C++: Faster Than Light Compiler](https://rysana.com/ftlc)
-- [Proxmox VE flaw lets container console users run commands as root on the host](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root)
+- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
+- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
+- [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)
+- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
+- [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
+- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
+- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
+- [OSAI Defense](https://osaidefense.org/)
+- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
+- [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
 
-*마지막 업데이트: 2026-12-27T00:12:16Z*
+*마지막 업데이트: 2026-12-27T11:01:22Z*
