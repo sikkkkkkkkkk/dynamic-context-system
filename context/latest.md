@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-28T00:22:44Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-28T12:55:32Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
-- [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
-- [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
-- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
-- [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
-- [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
-- [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
-- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
-- [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
-- [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
+- [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
+- [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
+- [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
+- [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
+- [NetHack 5.0.1](https://www.nethack.org/common/index.html)
+- [U.S. Has Launched Military Strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
+- [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
+- [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
+- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
+- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
 
-*마지막 업데이트: 2026-12-28T00:22:44Z*
+*마지막 업데이트: 2026-12-28T12:55:32Z*
