@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-27T11:01:22Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-28T00:22:44Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Asahi Linux Progress Linux 7.4](https://asahilinux.org/2026/12/progress-report-7-4/)
-- [Japan's word of the year is 'gyurareru', a term for losing your job to AI](https://www.nippon.com/en/articles/-/58275)
-- [Ask HN: Writing a Book](https://news.ycombinator.com/item?id=51071910)
-- [Dav1d 1.6.0 Concorde](https://jbkempf.com/blog/2026/dav1d-1.6.0/)
-- [Stryker – What is mutation testing?](https://stryker-mutator.io/docs/)
-- [Intel GPU D270: Software Ready for Evolving AI Models](https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html)
-- [WorldFlow – Large-scale Text-to-Video Generation in Representation Space](https://tianxingwu.github.io/pages/WorldFlow/)
-- [OSAI Defense](https://osaidefense.org/)
-- [Dither is a programming language for creative coding](https://dither-lang.netlify.app/)
-- [Meta-review identifies what works and what doesn't, to reduce crime and violence](https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and)
+- [Everything Wrong With Anubis('s default configuration)](https://hackerdude.tech/vault/Anubis/)
+- [US AI Compute to More Than Quintuple by 2028](https://www.apollo.com/wealth/insights-news/insights/daily-spark/us-ai-compute-to-more-than-quintuple-by-2028)
+- [The anime girl blocking bots from websites](https://www.keyspace.blog/p/the-anime-girl-protecting-websites)
+- [AI debt insurance cost surges to record level](https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de)
+- [Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual](https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/)
+- [New stool test detects 90% of colorectal cancer cases](https://www.sciencedaily.com/releases/2026/12/261220230524.htm)
+- [Windows 3.1 source code leaked](https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/)
+- [JSON Huang: an algorithm for parsing JSON on GPUs](http://chunkofcoal.com/posts/gpu-json/)
+- [Jucheware: The Everyday Software of North Korean IT Workers [video]](https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers)
+- [Model_Citizens: 40th Chaos Communication Congress](https://events.ccc.de/congress/2026/infos/startpage.html)
 
-*마지막 업데이트: 2026-12-27T11:01:22Z*
+*마지막 업데이트: 2026-12-28T00:22:44Z*
