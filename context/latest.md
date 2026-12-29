@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-28T12:55:32Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-29T03:17:54Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Scientists found the missing nutrients bees need, boosting colonies up to 15x](https://www.sciencedaily.com/releases/2026/12/261220203223.htm)
-- [Insecure RSA Keys in China's Passport-Issuing Certificates](https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html)
-- [I Give Up on Games](https://ivysly.com/blog/i-give-up-on-games)
-- [Exploring CPU Caches](https://david.alvarezrosa.com/posts/exploring-cpu-caches/)
-- [NetHack 5.0.1](https://www.nethack.org/common/index.html)
-- [U.S. Has Launched Military Strike on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military)
-- [Joining Thinking Machines](https://www.andyrdt.com/posts/joining-thinking-machines)
-- [Playing Chess with Astra and Fable](https://alexandershov.github.io/playing-chess-with-astra-and-fable/)
-- [I'm Exhausted](https://news.ycombinator.com/item?id=51083345)
-- [FM Radio Cartridge for Game Boy](https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html)
+- [DeFormer: Latent-Based Music Source Separation Beyond Four Stems](https://facebookresearch.github.io/DeFormer/)
+- [Linux man-pages are no longer maintained due to lack of funding](https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/)
+- [OpenRouter for Uncensored Models](https://openuncensored.com)
+- [Removing a fraud prevention test from Claude](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)
+- [Humane](https://www.yanirnulman.com/humane)
+- [The future of electronics is European: A sovereign factory in Hamburg [video]](https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg)
+- [Springer Nature websites offline for days after cyberattack](https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack)
+- [Inference Cooperative](https://inference.coop/)
+- [Progress in the slow removal of high memory](https://lwn.net/Articles/1111617/)
+- [The recovery of the Morris Worm's original source code, after 38 years](https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm)
 
-*마지막 업데이트: 2026-12-28T12:55:32Z*
+*마지막 업데이트: 2026-12-29T03:17:54Z*
