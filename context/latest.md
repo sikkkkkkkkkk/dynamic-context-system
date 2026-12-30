@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-30T01:43:09Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-30T11:42:21Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [ChatGPT Is Not Your Friend](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html)
-- [Oooops they did it again](https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6)
+- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
+- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
+- [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
+- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
+- [Beating Super Mario Bros. In Under 1 Minute](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/)
+- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
 - [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
 - [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
 - [String operations are evil](https://boppreh.com/strings)
 - [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
-- [ConfusedTCP: Linux remote kernel memory corruption on default configuration](https://www.openwall.com/lists/oss-security/2026/12/29/9)
-- [How Postgres Gets Developed](https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built/)
-- [5.4M Solar Panels](https://tech.marksblogg.com/american-solar-farms-v3.html)
-- [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
 
-*마지막 업데이트: 2026-12-30T01:43:09Z*
+*마지막 업데이트: 2026-12-30T11:42:21Z*
