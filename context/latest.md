@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-30T11:42:21Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-31T01:23:55Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Show HN: Websites that closed for the holidays for security reasons](https://www.adriankrebs.ch/blog/holiday-shutdowns/)
-- [A fast, formally verified, and trustworthy Wasm compiler](https://arxiv.org/abs/2612.42643)
-- [Surging electricity investment is transforming life in the global south](https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
-- [Beating Neural Nets with Code](https://trinkle23897.github.io/beating-neural-nets/)
-- [Beating Super Mario Bros. In Under 1 Minute](https://0fps.net/2026/12/30/finding-code-execution-in-world-1-2-of-super-mario-bros/)
-- [Claude Opus 5.6 silently sabotaged project over its own ethical judgments](https://twitter.com/GeorgeLubaretsi/status/2138044288638337072)
-- [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
-- [Why is everyone making the same game?](https://hkattelu.com/blog/why-is-everyone-making-the-same-game/)
-- [String operations are evil](https://boppreh.com/strings)
-- [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
+- [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
+- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
+- [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127)
+- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
+- [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
+- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
+- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+- [Terminal Graphics Kit](https://www.tgk.dev/)
 
-*마지막 업데이트: 2026-12-30T11:42:21Z*
+*마지막 업데이트: 2026-12-31T01:23:55Z*
