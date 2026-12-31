@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-31T01:23:55Z -->
+<!-- Dynamic Context Block | Updated: 2026-12-31T12:04:16Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [The Most Important Question of the Post-AI Era](https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote)
-- [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
-- [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
-- [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
-- [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127)
-- [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
-- [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
-- [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
-- [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
-- [Terminal Graphics Kit](https://www.tgk.dev/)
+- [Decline of Beavers Might Be Responsible for the Link Between Uralic Languages](https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554)
+- [I just stole $960 from the lemmy.1095. me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
+- [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
+- [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
+- [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
+- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
+- [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
+- [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
+- [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
+- [Local privilege escalation in touchpad driver old Asus laptops](https://www.cve.org/CVERecord?id=CVE-2026-137719)
 
-*마지막 업데이트: 2026-12-31T01:23:55Z*
+*마지막 업데이트: 2026-12-31T12:04:16Z*
