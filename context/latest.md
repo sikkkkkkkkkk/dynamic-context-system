@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2026-12-31T12:04:16Z -->
+<!-- Dynamic Context Block | Updated: 2027-01-01T01:43:51Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Decline of Beavers Might Be Responsible for the Link Between Uralic Languages](https://www.iflscience.com/the-decline-of-beavers-might-be-responsible-for-the-curious-link-between-finnish-estonian-and-hungarian-85554)
-- [I just stole $960 from the lemmy.1095. me spambots](https://fedia.io/m/fediverse@lemmy.world/t/4716636)
-- [Tell HN: Happy New Year](https://news.ycombinator.com/item?id=51130763)
-- [ARTEX attacks and how to stop them](https://stopartex.com/ttps)
-- [Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate](https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite)
-- [Claude Sift Beacon Evidence](https://github.com/DavidBellamy/claude-sift-beacon-evidence)
-- [California outlaws free AI tools that won't tag your pictures](https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging)
-- [Show HN: Picgrep – ripgrep for images: cat{2} on sofa -dog, OCR, CLIP](https://github.com/sunmodza/picgrep)
-- [Chromium, The open-source web browser Google Chrome is built from, is in F-Droid](https://f-droid.org/packages/org.chromium.chrome.fdroid/)
-- [Local privilege escalation in touchpad driver old Asus laptops](https://www.cve.org/CVERecord?id=CVE-2026-137719)
+- [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
+- [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
+- [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+- [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
+- [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
+- [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
+- [Firecracker for macOS](https://github.com/exoharness/firecracker-macos)
+- [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
+- [Open Problems in History](https://historyproblems.com/about)
+- [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
 
-*마지막 업데이트: 2026-12-31T12:04:16Z*
+*마지막 업데이트: 2027-01-01T01:43:51Z*
