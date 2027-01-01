@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2027-01-01T01:43:51Z -->
+<!-- Dynamic Context Block | Updated: 2027-01-01T12:28:25Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Wriston, Havelock, and the Return of Orality](https://nealstephenson.substack.com/p/wriston-havelock-and-the-return-of)
-- [Unkernel](https://simonwillison.net/2026/Dec/31/unkernel/)
-- [The $25B Eigenvector [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-- [What Do People Do All Day?](https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/)
-- [Grok 5 and River-1-Base](https://simonwillison.net/2026/Dec/31/grok-5-river-1/)
-- [Plaud – Cybersecurity Incident](https://security.plaud.ai/notice)
-- [Firecracker for macOS](https://github.com/exoharness/firecracker-macos)
-- [Tattle HN: Opus 5.5 is aggressivly checking licenses](https://news.ycombinator.com/item?id=51139671)
+- [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
+- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
+- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
+- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
+- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
+- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
+- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
+- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
 - [Open Problems in History](https://historyproblems.com/about)
-- [Satoshi's miner, the PS3, and a 17-year-old memory leak](https://bitslog.com/2026/12/30/satoshis-miner-the-ps3-and-a-17-year-old-memory-leak/)
+- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
 
-*마지막 업데이트: 2027-01-01T01:43:51Z*
+*마지막 업데이트: 2027-01-01T12:28:25Z*
