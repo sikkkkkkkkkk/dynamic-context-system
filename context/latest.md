@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2027-01-02T01:44:47Z -->
+<!-- Dynamic Context Block | Updated: 2027-01-02T11:15:00Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [OpenAudible Has Been Discontinued](https://openaudible.org/)
+- [Maple Mono 8: open-source rounded monospace font with variable weight](https://font.subf.dev/?v=8)
+- [Blood language: More sweat and tears than proper benchmarking](https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1)
+- [Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]](https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf)
+- [StarCraft Ghost Full Game Restored (Mostly)](https://ghost.hack.build)
+- [Stewart Brand has died](https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html)
+- [174 new Polymarket accounts bet 18.6x normal before the Iran strike](https://www.petervijeh.com/projects/iran-strike)
+- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/)
+- [OpenAudible has been discontinued](https://openaudible.org/)
 - [Outperforming Rust's HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
 - [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
-- [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
-- [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
-- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
-- [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
-- [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
-- [Ask HN: Print magazines worth supporting?](https://news.ycombinator.com/item?id=51149801)
-- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
 
-*마지막 업데이트: 2027-01-02T01:44:47Z*
+*마지막 업데이트: 2027-01-02T11:15:00Z*
