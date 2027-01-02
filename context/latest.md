@@ -1,4 +1,4 @@
-<!-- Dynamic Context Block | Updated: 2027-01-01T12:28:25Z -->
+<!-- Dynamic Context Block | Updated: 2027-01-02T01:44:47Z -->
 <!-- Version: 1.0 -->
 
 ### [SNS] 최신 트렌드 키워드
@@ -149,15 +149,15 @@
 ---
 
 ### 📰 최신 참고 소스
-- [Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling](https://github.com/ianchitdas/Cadence)
-- [A toy phone sold on Amazon had a hidden program in it to check in and send texts](https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home)
-- [Codex Desktop sends raw Git diffs to analytics with analytics disabled](https://github.com/openai/codex/issues/71902)
-- [Dow dumped record amount of likely cancer-causing toxin into Mississippi River](https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/)
-- [The Joy of Kintsugi](https://www.autodidacts.io/the-joy-of-kintsugi/)
-- [Keeping SSH keys off my laptop](https://gavin.carothers.name/2026/12/31/keeping-ssh-keys-off-my-laptop/)
-- [The $25B Eigenvector (2006) [pdf]](https://www.rose-hulman.edu/~bryan/googleFinalVersionFixed.pdf)
-- [Tell HN: Opus 5.5 is aggressively checking licenses](https://news.ycombinator.com/item?id=51139671)
-- [Open Problems in History](https://historyproblems.com/about)
-- [Ask HN: Good alternatives to Claude?](https://news.ycombinator.com/item?id=51139409)
+- [OpenAudible Has Been Discontinued](https://openaudible.org/)
+- [Outperforming Rust's HashMap with 300 Lines of C](https://fredric-cover.me/outperforming-rusts-hashmap-with-300-lines-of-c/)
+- [Is there anything left in the dream of cold fusion?](https://www.quantamagazine.org/is-there-anything-left-in-the-dream-of-cold-fusion-20261102/)
+- [Weirdstuff Warehouse Reopens](https://weirdstuff.com/)
+- [Helios (YC F26) Is Hiring a Founding Engineer in Boston](https://www.heliosinc.ai/engineer)
+- [Detecting speech without AI in just 18 KiB of C](https://arxiv.org/abs/2612.49265)
+- [The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader](https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/)
+- [Tell HN: Travis CI shutting down by July 2027](https://news.ycombinator.com/item?id=51150413)
+- [Ask HN: Print magazines worth supporting?](https://news.ycombinator.com/item?id=51149801)
+- [TRELLIS.3](https://microsoft.github.io/TRELLIS.3/)
 
-*마지막 업데이트: 2027-01-01T12:28:25Z*
+*마지막 업데이트: 2027-01-02T01:44:47Z*
